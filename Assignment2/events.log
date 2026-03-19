@@ -1,0 +1,19 @@
+2025-10-08 10:49:40 GUARD_MODE_ACTIVATED
+2025-10-08 10:49:48 CONVERSATION_START: Hello, I don't recognize you. Who are you and what brings you here?
+2025-10-08 10:50:05 ESCALATION_LEVEL_2_SUSPICION_NO_RESPONSE: I'm not satisfied with your answer. This room is monitored. State your business clearly or leave.
+2025-10-08 10:50:19 ESCALATION_LEVEL_3_WARNING_NO_RESPONSE: This is your final warning. Leave immediately or I will alert security.
+2025-10-08 11:06:46 GUARD_MODE_ACTIVATED
+2025-10-08 11:06:53 CONVERSATION_START: Hello, I don't recognize you. Who are you and what brings you here?
+2025-10-08 11:07:09 ESCALATION_LEVEL_2_SUSPICION_NO_RESPONSE: I'm not satisfied with your answer. This room is monitored. State your business clearly.
+2025-10-08 11:09:39 GUARD_MODE_ACTIVATED
+2025-10-08 11:09:46 CONVERSATION_START: Hello, I don't recognize you. Who are you and what brings you here?
+2025-10-08 11:10:02 ESCALATION_LEVEL_2_SUSPICION_NO_RESPONSE: I'm not satisfied with your answer. This room is monitored. State your business clearly.
+2025-10-08 11:10:24 ESCALATION_LEVEL_3_WARNING_NO_RESPONSE: This is your final warning. Leave immediately or I will alert security.
+2025-10-08 11:11:45 GUARD_MODE_ACTIVATED
+2025-10-08 11:11:59 CONVERSATION_START: Hello, I don't recognize you. Who are you and what brings you here?
+2025-10-08 11:12:21 ESCALATION_LEVEL_2_SUSPICION_NO_RESPONSE: I'm not satisfied with your answer. This room is monitored. State your business clearly.
+2025-10-08 11:14:14 GUARD_MODE_ACTIVATED
+2025-10-08 11:14:21 CONVERSATION_START: Hello, I don't recognize you. Who are you and what brings you here?
+2025-10-08 11:38:02 GUARD_MODE_ACTIVATED
+2025-10-08 11:38:11 CONVERSATION_STARTED: unknown_detected
+2025-10-08 11:38:21 AGENT_FALLBACK_PROMPT
